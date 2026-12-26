@@ -1,3 +1,14 @@
+# First slides · GitHub Learning Lab
+
+An early exercise in the GitHub branch and pull request workflow. The slide engine and course instructions came from GitHub Learning Lab.
+
+[Opening slide](_posts/0000-01-01-intro.md) · [My practice slide](_posts/0000-01-02-Meracle-Tech.md) · [Current projects](https://github.com/Meracle-Tech)
+
+The original lesson is preserved below for context. The bundled dependencies are historical. You can read both slides directly on GitHub without installing anything.
+
+<details>
+<summary>Original Learning Lab instructions</summary>
+
 # Your GitHub Learning Lab Repository for Introducing GitHub
 
 Welcome to **your** repository for your GitHub Learning Lab course. This repository will be used during the different activities that I will be guiding you through. See a word you don't understand? We've included an emoji 📖 next to some key terms. Click on it to see its definition.
@@ -11,3 +22,5 @@ I'm the GitHub Learning Lab bot and I'm here to help guide you in your journey t
 I'll meet you over there, can't wait to get started!
 
 This course is using the :sparkles: open source project [reveal.js](https://github.com/hakimel/reveal.js/). In some cases we’ve made changes to the history so it would behave during class, so head to the original project repo to learn more about the cool people behind this project.
+
+</details>
